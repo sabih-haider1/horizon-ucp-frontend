@@ -1,0 +1,200 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ],
+      "regex": "^/_next/static(?:/(.*))(?:/)?$"
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ],
+      "regex": "^/fonts(?:/(.*))(?:/)?$"
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ],
+      "regex": "^/images(?:/(.*))(?:/)?$"
+    }
+  ],
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admissions",
+      "regex": "^/dashboard/admissions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admissions(?:/)?$"
+    },
+    {
+      "page": "/dashboard/audit",
+      "regex": "^/dashboard/audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/audit(?:/)?$"
+    },
+    {
+      "page": "/dashboard/budgeting",
+      "regex": "^/dashboard/budgeting(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/budgeting(?:/)?$"
+    },
+    {
+      "page": "/dashboard/courses",
+      "regex": "^/dashboard/courses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/courses(?:/)?$"
+    },
+    {
+      "page": "/dashboard/exam-center",
+      "regex": "^/dashboard/exam\\-center(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/exam\\-center(?:/)?$"
+    },
+    {
+      "page": "/dashboard/fees",
+      "regex": "^/dashboard/fees(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/fees(?:/)?$"
+    },
+    {
+      "page": "/dashboard/hiring",
+      "regex": "^/dashboard/hiring(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/hiring(?:/)?$"
+    },
+    {
+      "page": "/dashboard/it-support",
+      "regex": "^/dashboard/it\\-support(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/it\\-support(?:/)?$"
+    },
+    {
+      "page": "/dashboard/library",
+      "regex": "^/dashboard/library(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/library(?:/)?$"
+    },
+    {
+      "page": "/dashboard/payroll",
+      "regex": "^/dashboard/payroll(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/payroll(?:/)?$"
+    },
+    {
+      "page": "/dashboard/policies",
+      "regex": "^/dashboard/policies(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/policies(?:/)?$"
+    },
+    {
+      "page": "/dashboard/pr",
+      "regex": "^/dashboard/pr(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/pr(?:/)?$"
+    },
+    {
+      "page": "/dashboard/procurement",
+      "regex": "^/dashboard/procurement(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/procurement(?:/)?$"
+    },
+    {
+      "page": "/dashboard/results",
+      "regex": "^/dashboard/results(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/results(?:/)?$"
+    },
+    {
+      "page": "/dashboard/risk",
+      "regex": "^/dashboard/risk(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/risk(?:/)?$"
+    },
+    {
+      "page": "/dashboard/settings",
+      "regex": "^/dashboard/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/settings(?:/)?$"
+    },
+    {
+      "page": "/dashboard/strategy",
+      "regex": "^/dashboard/strategy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/strategy(?:/)?$"
+    },
+    {
+      "page": "/dashboard/student-services",
+      "regex": "^/dashboard/student\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/student\\-services(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}
